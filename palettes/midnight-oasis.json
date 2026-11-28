@@ -1,0 +1,23 @@
+{
+  "name": "Midnight Oasis",
+  "background": "#26262E",
+  "black": "#363A45",
+  "blue": "#2450A6",
+  "brightBlack": "#7E89A0",
+  "brightBlue": "#6592EB",
+  "brightCyan": "#33D9FA",
+  "brightGreen": "#00B874",
+  "brightPurple": "#C283D4",
+  "brightRed": "#EE5D5D",
+  "brightWhite": "#EBEDEB",
+  "brightYellow": "#F5C864",
+  "cursorColor": "#FFF01F",
+  "cyan": "#058494",
+  "foreground": "#C5C9D5",
+  "green": "#007047",
+  "purple": "#87469B",
+  "red": "#A42222",
+  "selectionBackground": "#40E0D0",
+  "white": "#A9ABA9",
+  "yellow": "#F59632"
+}

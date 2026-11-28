@@ -1,0 +1,13 @@
+# Build artifacts (attach to GitHub Releases instead of committing)
+*.vsix
+
+# Local build & dev scripts (kept offline, out of Git)
+scripts/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db

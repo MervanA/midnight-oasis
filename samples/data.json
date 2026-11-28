@@ -1,0 +1,25 @@
+{
+  "name": "midnight-oasis",
+  "version": "0.4.0",
+  "active": true,
+  "release": null,
+  "count": 42,
+  "ratio": 0.6180339887,
+  "large": 1.5e10,
+  "nested": {
+    "palette": {
+      "selection": "#40E0D0",
+      "accent": "#2596BE"
+    },
+    "empty": [],
+    "tags": [
+      "dark",
+      "oasis",
+      "sunset"
+    ],
+    "flags": {
+      "debug": false,
+      "strict": true
+    }
+  }
+}

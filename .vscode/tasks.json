@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build & Install Extension",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File ./scripts/install.ps1",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "Package VSIX Only",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File ./scripts/build.ps1",
+      "group": "none",
+      "problemMatcher": []
+    },
+    {
+      "label": "Enable Live Dev Mode (Link)",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File ./scripts/link-dev.ps1",
+      "group": "none",
+      "problemMatcher": []
+    }
+  ]
+}

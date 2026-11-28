@@ -1,0 +1,23 @@
+{
+  "name": "Burning Daylight",
+  "background": "#F6F3EC",
+  "black": "#232B38",
+  "blue": "#1A4585",
+  "brightBlack": "#646D7A",
+  "brightBlue": "#2B61B8",
+  "brightCyan": "#167C8C",
+  "brightGreen": "#1E8563",
+  "brightPurple": "#8E3DA8",
+  "brightRed": "#D92B48",
+  "brightWhite": "#38414F",
+  "brightYellow": "#D4561E",
+  "cursorColor": "#BE1B36",
+  "cyan": "#0E5E6B",
+  "foreground": "#18202C",
+  "green": "#14664B",
+  "purple": "#73298A",
+  "red": "#BE1B36",
+  "selectionBackground": "#1F7A6E",
+  "white": "#5B6473",
+  "yellow": "#B53D12"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "midnight-oasis",
+  "displayName": "Midnight Oasis",
+  "description": "A calm desert-inspired color theme pair (Midnight Oasis dark & Burning Daylight light) for VS Code, Antigravity, and Windows Terminal.",
+  "version": "1.0.0",
+  "publisher": "MervanA",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#222838",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MervanA/midnight-oasis.git"
+  },
+  "homepage": "https://github.com/MervanA/midnight-oasis#readme",
+  "bugs": {
+    "url": "https://github.com/MervanA/midnight-oasis/issues"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "midnight",
+    "oasis",
+    "burning daylight",
+    "dark",
+    "light",
+    "theme",
+    "antigravity",
+    "desert"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Midnight Oasis",
+        "uiTheme": "vs-dark",
+        "path": "./themes/midnight-oasis.json"
+      },
+      {
+        "label": "Burning Daylight",
+        "uiTheme": "vs",
+        "path": "./themes/burning-daylight.json"
+      }
+    ]
+  }
+}
