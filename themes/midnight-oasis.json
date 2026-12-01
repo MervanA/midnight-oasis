@@ -25,8 +25,8 @@
     "editorMarkerNavigationInfo.background": "#6592EB",
     "editorMarkerNavigationInfo.headerBackground": "#6592EB1A",
     "editorStickyScroll.background": "#26262E",
-    "editorStickyScroll.shadow": "#000000",
-    "editor.lineHighlightBackground": "#363A4518",
+    "editorStickyScroll.shadow": "#00000066",
+    "editor.lineHighlightBackground": "#2E313B",
     "editorIndentGuide.background1": "#363A4550",
     "editorIndentGuide.activeBackground1": "#7E89A070",
     "editorWhitespace.foreground": "#7E89A055",
@@ -257,14 +257,14 @@
     "textLink.activeForeground": "#FFF01F",
     "textPreformat.foreground": "#C5C9D5",
     "terminal.ansiBlack": "#363A45",
-    "terminal.ansiRed": "#A42222",
-    "terminal.ansiGreen": "#007047",
+    "terminal.ansiRed": "#D64242",
+    "terminal.ansiGreen": "#009C63",
     "terminal.ansiYellow": "#F59632",
-    "terminal.ansiBlue": "#2450A6",
-    "terminal.ansiMagenta": "#87469B",
+    "terminal.ansiBlue": "#497AE0",
+    "terminal.ansiMagenta": "#A868BD",
     "terminal.ansiCyan": "#058494",
     "terminal.ansiWhite": "#A9ABA9",
-    "terminal.ansiBrightBlack": "#7E89A0",
+    "terminal.ansiBrightBlack": "#8590A8",
     "terminal.ansiBrightRed": "#EE5D5D",
     "terminal.ansiBrightGreen": "#00B874",
     "terminal.ansiBrightYellow": "#F5C864",
@@ -309,7 +309,7 @@
       ],
       "name": "Comments",
       "settings": {
-        "foreground": "#7E89A0",
+        "foreground": "#8590A8",
         "fontStyle": "italic"
       }
     },
@@ -563,7 +563,7 @@
       ],
       "name": "Markdown Heading Punctuation",
       "settings": {
-        "foreground": "#7E89A0"
+        "foreground": "#8590A8"
       }
     },
     {
@@ -593,7 +593,7 @@
       ],
       "name": "Markdown Code Blocks & Punctuation",
       "settings": {
-        "foreground": "#7E89A0"
+        "foreground": "#8590A8"
       }
     },
     {
@@ -679,7 +679,7 @@
     "modifier": "#C283D4",
     "string": "#F5C864",
     "number": "#F59632",
-    "comment": "#7E89A0",
+    "comment": "#8590A8",
     "variable": "#C5C9D5",
     "variable.readonly": "#F5C864",
     "variable.defaultLibrary": "#33D9FA",
