@@ -2,6 +2,15 @@
 
 All notable changes to **Midnight Oasis** will be documented in this file.
 
+## [1.1.1] - 2026-12-01
+
+### Added
+- **Visual Studio (2022 / 2026)** IDE theme packaging (`visualstudio/pack_vsix.py`) for converting both themes into native `.pkgdef` / `.vsix` packages.
+
+### Fixed
+- Packaged VS Code `.vsix` with official `@vscode/vsce` so Marketplace README, changelog, icons, and showcase images render properly.
+- Updated extension description and keywords to include Visual Studio, Vim, and Neovim.
+
 ## [1.1.0] - 2026-12-01
 
 ### Changed

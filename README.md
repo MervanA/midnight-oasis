@@ -1,6 +1,6 @@
 # Midnight Oasis
 
-> A calm dark & light color theme pair inspired by a quiet desert oasis — **Midnight Oasis** for night and **Burning Daylight** for day. Crafted for **VS Code**, **Antigravity**, **Windows Terminal**, and **Vim / Neovim**.
+> A calm dark & light color theme pair inspired by a quiet desert oasis — **Midnight Oasis** for night and **Burning Daylight** for day. Crafted for **VS Code**, **Antigravity**, **Visual Studio**, **Windows Terminal**, and **Vim / Neovim**.
 
 ![Midnight Oasis — Dark Theme](assets/showcase-midnight-oasis.jpg)
 
@@ -14,10 +14,13 @@
 Install from the **Marketplace** / **Open VSX**, or download the `.vsix` from **Releases**:
 
 ```bash
-code --install-extension midnight-oasis-1.0.0.vsix
+code --install-extension midnight-oasis-<version>.vsix
 ```
 
 Then press `Ctrl+K Ctrl+T` to choose **Midnight Oasis** or **Burning Daylight**.
+
+#### Visual Studio (2022 / 2026)
+Download `midnight-oasis-vs-<version>.vsix` from **Releases**, double-click to install, then select **Tools → Theme → Midnight Oasis** or **Burning Daylight**.
 
 #### Windows Terminal
 Copy either scheme into your Windows Terminal `settings.json` under `"schemes": [...]`:

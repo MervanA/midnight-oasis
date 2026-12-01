@@ -1,3 +1,4 @@
+.github/**
 .vscode/**
 .vscode-test/**
 .gitignore
@@ -5,3 +6,4 @@ colors/**
 samples/**
 scripts/**
 terminal/**
+visualstudio/**

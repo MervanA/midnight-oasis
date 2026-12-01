@@ -1,8 +1,8 @@
 {
   "name": "midnight-oasis",
   "displayName": "Midnight Oasis",
-  "description": "A calm desert-inspired color theme pair (Midnight Oasis dark & Burning Daylight light) for VS Code, Antigravity, and Windows Terminal.",
-  "version": "1.1.0",
+  "description": "A calm desert-inspired color theme pair (Midnight Oasis dark & Burning Daylight light) for VS Code, Antigravity, Visual Studio, Windows Terminal, and Vim / Neovim.",
+  "version": "1.1.1",
   "publisher": "MervanA",
   "license": "MIT",
   "icon": "assets/icon.png",
@@ -32,6 +32,9 @@
     "light",
     "theme",
     "antigravity",
+    "visual studio",
+    "vim",
+    "neovim",
     "desert"
   ],
   "contributes": {
