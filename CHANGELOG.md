@@ -5,7 +5,7 @@ All notable changes to **Midnight Oasis** will be documented in this file.
 ## [1.1.1] - 2026-12-01
 
 ### Added
-- **Visual Studio (2022 / 2026)** IDE theme packaging (`visualstudio/pack_vsix.py`) for converting both themes into native `.pkgdef` / `.vsix` packages.
+- **Visual Studio (2022 / 2026)** IDE theme `.vsix` package for both **Midnight Oasis** and **Burning Daylight**.
 
 ### Fixed
 - Packaged VS Code `.vsix` with official `@vscode/vsce` so Marketplace README, changelog, icons, and showcase images render properly.
